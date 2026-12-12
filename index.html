@@ -250,6 +250,213 @@
     @media (max-width:880px) {
       #studio-fretboard svg>text[y="16"],#qz-arena-body svg>text[y="16"] {display:none}
     }
+
+    @media(min-width:851px) {
+      body header>div:first-child {gap:8px}
+      body header>div>div:first-child {gap:9px}
+      body header>div>div:last-child {gap:5px}
+      body header>div>div:last-child button {padding-inline:9px}
+      body header nav button {padding-inline:9px !important}
+    }
+    @media(max-width:1120px) {
+      header #tone-label,header #header-streak,header #btn-open-archive span {display:none}
+    }
+    @media(max-width:850px) {
+      body header nav {grid-template-columns:repeat(4,minmax(0,1fr))}
+    }
+    @media(max-width:460px) {
+      #tab-studio span {display:none}
+    }
+    #view-songs {margin-top:0}
+    .song-card {padding:22px 26px 18px;border-radius:22px;font-size:13px;color:var(--ink)}
+    .song-card button,.song-card select {cursor:pointer}
+    .song-card button:disabled {opacity:.28;cursor:default}
+    .song-card :focus-visible {outline:3px solid #c98712;outline-offset:2px;z-index:2}
+    .song-card svg {width:17px;height:17px;flex-shrink:0;stroke-width:2.3px}
+    .song-heading,.song-options,.song-lengths,.song-range,.song-credit,.song-picker,.song-guide,.song-foot,.song-caption,.song-hint,
+    .song-tempo,.song-transport,.song-deck button,.song-credit button,.song-range button {display:flex;align-items:center;gap:8px}
+    .song-heading,.song-foot,.song-caption {justify-content:space-between}
+    .song-picker {position:relative;width:fit-content}
+    .song-picker select {appearance:none;padding-right:32px;field-sizing:content;font-size:30px;letter-spacing:-1.2px;line-height:1.35;background:transparent;font-weight:800}
+    .song-picker option {font-size:17px;letter-spacing:0}
+    .song-picker svg {pointer-events:none;position:absolute;right:1px;color:#4f46e5;background:var(--light);border-radius:50%;width:24px;height:24px;padding:3px}
+    .song-meta,.song-credit {margin-top:5px;font-weight:600;color:var(--muted);font-size:13px}
+    .song-meta span {padding-left:12px;color:var(--action);font-weight:800}
+    .song-credit {gap:20px}
+    .song-credit button,.song-guide select {font-size:12px;font-weight:700;border:1px solid #dbe0ea;border-radius:10px;min-height:39px;padding:7px 12px;background:#fff;color:var(--ink)}
+    .song-options {margin:18px 0 12px;gap:13px}
+    .song-lengths {padding:3px;border-radius:11px;background:#f1f3f8;gap:2px}
+    .song-lengths button {font-weight:700;border-radius:9px;height:34px;min-width:60px;padding:0 10px;color:var(--muted)}
+    .song-lengths [aria-pressed=true] {background:#fff;color:var(--action);box-shadow:var(--card-shadow-sm)}
+    .song-range {gap:0}
+    .song-range button {width:36px;height:38px;justify-content:center;border-radius:10px}
+    .song-range b {min-width:84px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+    .song-guide {margin-left:auto;font-weight:600;color:var(--muted)}
+    .song-guide select {padding:6px 8px}
+    .song-deck {position:sticky;top:var(--head-height,65px);z-index:10;display:grid;align-items:center;grid-template-columns:auto 84px 1fr minmax(74px,auto) auto auto;gap:16px;
+      background:#192543;color:#fff;border-radius:16px;padding:13px 16px;box-shadow:0 6px 15px -8px #0f172a42}
+    .song-deck button {height:42px;min-width:38px;justify-content:center;border-radius:11px;font-weight:700}
+    .song-deck b {display:block;font-weight:700}
+    .song-transport {gap:6px}
+    #song-home {background:#ffffff13}
+    #song-play {background:#c7f4d9;color:#064e3b;min-width:88px;gap:6px;font-size:14px}
+    #song-play svg {width:15px;fill:currentColor}
+    #song-play.playing .play-icon,#song-play:not(.playing) .pause-icon {display:none}
+    #song-play.playing {background:#ffdfac;color:#713709}
+    .song-position {font-size:13px;text-align:center;font-variant-numeric:tabular-nums}
+    #song-pulse {margin:7px auto 2px;display:flex;justify-content:center;gap:6px}
+    #song-pulse i {border-radius:50%;width:8px;height:8px;background:#536383}
+    #song-pulse .active {background:#ffcf73;box-shadow:0 0 0 3px #ffcf732b}
+    .song-current,.song-up {display:flex;align-items:baseline;gap:10px}
+    .song-current {padding-left:20px;border-left:1px solid #ffffff30}
+    #song-current {font-size:30px;font-weight:800;line-height:1.25;white-space:nowrap;letter-spacing:-.8px}
+    .song-acc {font-family:Arial,"Segoe UI Symbol",sans-serif;font-weight:600;font-size:.77em;letter-spacing:0;margin:0 .08em;vertical-align:.1em}
+    .song-current small,.sheet-change small {font-size:.67em;letter-spacing:-.01em;vertical-align:.26em}
+    #song-target {font-weight:700;font-size:13px;color:#baf7d7;white-space:nowrap}
+    .song-up {color:#b8c6df;font-size:12px;gap:6px}
+    #song-up {font-size:17px;color:#fff;min-width:62px;white-space:nowrap}
+    .song-tempo {background:#ffffff12;gap:0;border-radius:11px}
+    .song-tempo label {display:flex;align-items:center;flex-direction:column;font-size:10px;color:#c4cfe3;line-height:1;font-weight:700}
+    #song-bpm {width:43px;text-align:center;font-size:17px;line-height:1.35;background:none;color:#fff;appearance:textfield;-moz-appearance:textfield}
+    #song-bpm::-webkit-inner-spin-button,#song-bpm::-webkit-outer-spin-button {-webkit-appearance:none;margin:0}
+    #song-repeat {border:1px solid #8291ae;padding:0 12px;color:#dee5f0}
+    #song-repeat[aria-pressed=true] {background:#def7ec;border-color:#def7ec;color:#065f46}
+    .song-hint {margin:14px 2px 18px;align-items:baseline;gap:10px;font-size:14px;color:#334155;line-height:1.65;text-wrap:pretty}
+    .song-hint b {flex:none;background:var(--light);color:var(--action);font-size:12px;text-align:center;min-width:31px;padding:2px 4px;border-radius:6px}
+    .song-caption,.song-foot,.song-about {color:var(--muted);font-size:12px;line-height:1.65;font-weight:500}
+    .song-caption {padding:0 1px 8px}
+    #song-score {display:grid;gap:12px;border-block:1px solid #e2e8f0;padding:17px 0}
+    .sheet-row {display:grid;grid-template-columns:44px repeat(4,minmax(0,1fr));align-items:stretch;break-inside:avoid}
+    .sheet-section {display:flex;align-items:center}
+    .sheet-section b {width:31px;border:1.6px solid currentColor;border-radius:3px;line-height:1.75;font-size:15px;font-weight:800;text-align:center}
+    .sheet-bar {position:relative;min-width:0;color:#23314a;border-left:1px solid #77849b;min-height:78px;padding:16px 3px 8px;display:flex;flex-direction:column;gap:6px;justify-content:center;
+      background:linear-gradient(#d4dce8 1px,transparent 1px) top left/100% 100% no-repeat,linear-gradient(0deg,#d4dce8 1px,transparent 1px)}
+    .sheet-bar:last-child {border-right:1.5px solid #65738a}
+    .sheet-row:last-child .sheet-bar:last-child {border-right:5px double #334155}
+    .sheet-bar.in-range {background-color:#f3f5ff;box-shadow:inset 0 2px #9baaf9}
+    .sheet-bar.range-start {border-left:3px solid #4f46e5}
+    .sheet-bar.range-end {box-shadow:inset -3px 0 #4f46e5,inset 0 2px #9baaf9}
+    .sheet-bar[aria-current] {background:#4338ca;color:white;border-color:#4338ca;box-shadow:none}
+    .sheet-number {position:absolute;left:7px;top:3px;font-size:11px;font-weight:700;line-height:1.25;color:var(--muted);font-variant-numeric:tabular-nums}
+    .sheet-notes,.sheet-slashes {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:center;width:100%}
+    .sheet-change {display:flex;justify-content:center;align-items:baseline;gap:9px;line-height:1.25;white-space:nowrap}
+    .sheet-change strong {font-size:26px;letter-spacing:-.025em;font-weight:800}
+    .sheet-guide {color:var(--forest);font-weight:700;font-size:14px}
+    .split .sheet-change {gap:4px}
+    .split .sheet-change strong {font-size:21px}
+    .split .sheet-guide {font-size:12px}
+    .sheet-bar[aria-current] .sheet-number {color:#e0e7ff}
+    .sheet-bar[aria-current] .sheet-guide {color:#b8f7d5}
+    .sheet-bar[aria-current].split .sheet-change:not(.current) {opacity:.72}
+    .sheet-bar[aria-current].split .current strong {text-decoration:underline;text-underline-offset:4px;text-decoration-color:#fde68a}
+    .sheet-slashes {margin-top:3px;height:10px;justify-items:center}
+    .sheet-slashes i {height:9px;width:3px;transform:skewX(-28deg);background:#b4bfce}
+    .sheet-bar[aria-current] .sheet-slashes i {background:#aeaef5}
+    .sheet-bar[aria-current] .sheet-slashes .active {background:#ffe190;width:7px;height:11px}
+    .song-foot {padding:12px 0 6px}
+    #song-rounds {font-weight:700;color:var(--action)}
+    .song-about a {white-space:nowrap;display:inline-block;color:var(--action);text-decoration:underline;text-underline-offset:3px;font-weight:700;margin-left:4px}
+    .song-print-title,.focus-mode .song-hint,.focus-mode .song-caption,.focus-mode .song-about {display:none}
+    .focus-mode .song-deck {margin-bottom:16px}
+    @media(hover:hover) {
+      .song-range button:enabled:hover,.song-credit button:hover,.song-lengths button:hover {background:#e5e7ff}
+      .song-deck button:hover {filter:brightness(1.1);box-shadow:inset 0 0 0 50px #ffffff14}
+      .sheet-bar:not([aria-current]):hover {background:#e0e7ff}
+    }
+    @media(max-width:955px) {
+      .song-card {padding:18px}
+      .song-deck {padding:12px;gap:10px;grid-template-columns:auto 68px 1fr auto auto auto}
+      .song-current,.song-up {display:grid;gap:1px}
+      .song-current {padding-left:16px}
+      #song-current {font-size:25px}
+      #song-target {font-size:12px}
+      .sheet-change {flex-direction:column;align-items:center;gap:1px !important}
+    }
+    @media(max-width:735px) {
+      .song-card {padding:14px 12px;border-radius:18px}
+      .song-credit>span {display:none}
+      .song-deck {grid-template-columns:auto 1fr auto;grid-template-areas:"position now up" "play tempo loop";gap:10px 9px}
+      .song-position {grid-area:position;justify-self:center}
+      .song-current {grid-area:now;justify-self:stretch;text-align:center;padding:0;border:none}
+      .song-up {grid-area:up;text-align:center;justify-self:center}
+      .song-transport {grid-area:play}
+      .song-tempo {grid-area:tempo;justify-self:center}
+      #song-repeat {grid-area:loop}
+      .song-options {flex-wrap:wrap;justify-content:space-between;gap:7px;margin:12px 0 8px}
+      .song-lengths {justify-content:space-evenly;flex:1 1 100%}
+      .song-lengths button {flex:1 1 auto}
+      .song-guide {gap:5px;font-size:12px}
+      .song-guide select {min-height:36px;padding:5px 3px}
+      .sheet-row {grid-template-columns:36px repeat(4,minmax(0,1fr))}
+      .sheet-section b {font-size:13px;width:27px}
+      .sheet-bar {min-height:69px;gap:4px;padding:15px 1px 6px}
+      .sheet-change strong {font-size:22px}
+      .split .sheet-change strong {font-size:18px}
+      .song-picker select {font-size:26px}
+      .song-hint {font-size:13px;gap:6px;margin:11px 0 14px}
+    }
+    @media(max-width:530px) {
+      .song-card {padding:12px 9px}
+      .song-heading {padding:0 2px}
+      .song-meta {font-size:12px}
+      .song-meta span {padding-left:3px}
+      .song-credit button {padding:8px 10px}
+      .song-credit button span {display:none}
+      .song-deck {padding:10px 8px;border-radius:13px;gap:8px 5px}
+      .song-deck button {min-width:34px;height:39px}
+      #song-play {min-width:72px;gap:4px;font-size:13px}
+      #song-repeat {padding:0 7px;gap:4px;font-size:12px}
+      .song-tempo button {min-width:33px}
+      #song-bpm {width:37px}
+      .song-range b {min-width:70px;font-size:12px}
+      .song-range button {width:32px}
+      .song-hint {letter-spacing:-.2px}
+      .song-caption {font-size:11px;letter-spacing:-.3px;gap:5px;flex-wrap:wrap}
+      .song-foot,.song-about {font-size:11px}
+      #song-score {gap:9px;padding:12px 0}
+      .sheet-row {grid-template-columns:27px repeat(4,minmax(0,1fr))}
+      .sheet-section b {font-size:11px;width:22px}
+      .sheet-number {font-size:10px;left:4px}
+      .sheet-change strong {font-size:clamp(18px,5vw,22px)}
+      .sheet-guide {font-size:12px}
+      .split .sheet-change strong {font-size:clamp(14px,3.85vw,18px);letter-spacing:-.06em}
+      .split .sheet-change small {font-size:.68em}
+      .sheet-row:last-child .sheet-bar:last-child {border-right-width:3px}
+    }
+    @media(max-width:359px) {
+      .song-picker select {font-size:22px}
+      .song-card {padding:10px 6px}
+      .song-meta {font-size:11px}
+      .song-guide {font-size:0;gap:0}
+      .song-range button {width:29px}
+      .song-transport {gap:3px}
+      #song-play {min-width:63px}
+      #song-repeat span {display:none}
+      .sheet-row {grid-template-columns:26px repeat(2,minmax(0,1fr));row-gap:6px}
+      .sheet-section {grid-row:1/3;align-items:flex-start;padding-top:16px}
+      .sheet-bar:nth-child(3) {border-right:1px solid #77849b}
+      .split .sheet-change strong {font-size:18px}
+    }
+    @media(max-height:520px) {
+      body:has(#view-songs:not(.hidden))>header {position:static}
+      .song-deck {top:0}
+    }
+    @media print {
+      @page {size:A4 portrait;margin:14mm}
+      body:has(#view-songs:not(.hidden))>header,.song-heading>div,.song-options,.song-deck,.song-hint,.song-caption,.song-foot,.song-about,.sheet-guide,body:has(#view-songs:not(.hidden))>div {display:none !important}
+      body:has(#view-songs:not(.hidden)),body:has(#view-songs:not(.hidden)) main,.song-card {display:block!important;background:#fff;box-shadow:none;border:0;padding:0!important;margin:0!important;max-width:none}
+      .song-heading {display:flex;flex-direction:column-reverse;align-items:stretch;gap:0}
+      .song-print-title {display:flex;align-items:baseline;justify-content:space-between;font-weight:800;font-size:25px}
+      .song-print-title small {font-size:14px}
+      .song-heading>div:first-child {display:block!important;margin-bottom:10px}
+      .song-picker {display:none}
+      #song-score {gap:14px}
+      #song-score .sheet-bar {background:white;color:#111827;box-shadow:none;min-height:84px;border-left:1px solid #334155;border-block:1px solid #cbd5e1}
+      #song-score .sheet-number {color:#333}
+      #song-score .sheet-slashes i {background:#666;width:3px;height:10px;print-color-adjust:exact}
+      #song-score .sheet-change {opacity:1}
+      #song-score .sheet-change strong {text-decoration:none}
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
@@ -266,7 +473,8 @@
         <!-- Primary Navigation Segmented Pill -->
         <nav class="flex items-center gap-1 soft-pill p-1 rounded-2xl text-xs ml-1" aria-label="연습 메뉴">
           <button id="tab-daily" class="px-3.5 py-1.5 rounded-xl font-bold transition-all">오늘 연습</button>
-          <button id="tab-studio" class="px-3.5 py-1.5 rounded-xl font-bold transition-all">포지션 연습실</button>
+          <button id="tab-songs" class="px-3.5 py-1.5 rounded-xl font-bold transition-all">곡 연습</button>
+          <button id="tab-studio" class="px-3.5 py-1.5 rounded-xl font-bold transition-all"><span>포지션 </span>연습실</button>
           <button id="tab-quiz" class="px-3.5 py-1.5 rounded-xl font-bold transition-all">지판·청음</button>
         </nav>
       </div>
@@ -310,6 +518,7 @@
     <!-- VIEW 1: JENS LARSEN MODERN POSITION PRACTICE STUDIO                   -->
     <!-- ===================================================================== -->
     <div id="view-daily" class="hidden"></div>
+    <div id="view-songs" class="hidden"></div>
     <div id="view-studio" class="hidden space-y-3.5">
       <!-- Compact Above-the-Fold Control Header Card -->
       <section id="studio-controls-card" class="studio-card rounded-3xl p-4 sm:p-5 space-y-3">
@@ -953,8 +1162,8 @@
       { id: 'turnaround',    name: 'I-vi-ii-V',           bars: ['Cmaj7', 'Am7', 'Dm7', 'G7'],    keyScale: [0, 2, 4, 5, 7, 9, 11] },
       { id: 'ballad_canon',  name: '발라드 I-V-vi-iii',    bars: ['Cmaj7', 'G7', 'Am7', 'Em7'],    keyScale: [0, 2, 4, 5, 7, 9, 11] },
       { id: 'jazz_ballad',   name: '감성 발라드 IV-iv',     bars: ['Fmaj7', 'Fm7', 'Em7', 'A7'],    keyScale: [0, 2, 4, 5, 7, 9, 11] },
-      { id: 'satin_doll',    name: 'Satin Doll',          bars: ['Dm7', 'G7', 'Em7', 'A7'],       keyScale: [0, 2, 4, 5, 7, 9, 11] },
-      { id: 'autumn_leaves', name: 'Autumn Leaves',       bars: ['Am7', 'D7', 'Gmaj7', 'Cmaj7'],  keyScale: [7, 9, 11, 0, 2, 4, 6] },
+      { id: 'satin_doll',    name: 'Satin Doll · 4마디', bars: ['Dm7', 'G7', 'Em7', 'A7'],       keyScale: [0, 2, 4, 5, 7, 9, 11] },
+      { id: 'autumn_leaves', name: 'Autumn Leaves · 4마디', bars: ['Am7', 'D7', 'Gmaj7', 'Cmaj7'],  keyScale: [7, 9, 11, 0, 2, 4, 6] },
       { id: 'modal_ivm',     name: '모달 인터체인지',       bars: ['Cmaj7', 'Fm7', 'Cmaj7', 'G7'],  keyScale: [0, 2, 4, 5, 7, 9, 11] },
       { id: 'minor_ii_v_i',  name: 'Minor II-V-i',        bars: ['Bm7b5', 'E7', 'Am7', 'Am7'],    keyScale: [9, 11, 0, 2, 4, 5, 7] },
       { id: 'random_prog',   name: '🎲 랜덤 진행',         bars: ['Fmaj7', 'Fm7', 'Em7', 'A7'],    keyScale: [0, 2, 4, 5, 7, 9, 11] }
@@ -1375,6 +1584,351 @@
       }
     }
 
+    // One chorus per tune. Spaces divide bars, commas mark the change on beat three.
+    const songBook = [
+      {
+        id:'autumn', title:'Autumn Leaves', key:'Em', style:'스윙', tempo:66,
+        credit:'Joseph Kosma', link:'https://www.jazzguitar.be/blog/autumn-leaves-melody-and-solo',
+        sections:[
+          ['A1','Am7 D7 Gmaj7 Cmaj7 F#m7b5 B7 Em7 Em7','첫 박에 A · D · G · C를 치세요. 6번 줄과 5번 줄을 번갈아 쓰면 5프렛에서 3프렛으로 한 번만 이동해요.'],
+          ['A2','Am7 D7 Gmaj7 Cmaj7 F#m7b5 B7 Em7 Em7','같은 진행이 돌아왔어요. 1박에 근음을 친 뒤 3박에는 두 줄 아래, 두 프렛 높은 옥타브로 답해 보세요.'],
+          ['B','F#m7b5 B7 Em7 Em7 Am7 D7 Gmaj7 Cmaj7','이번에는 단조부터 시작해요. B7에서 D♯을 치고 Em7 첫 박에 바로 옆 E로 가 보세요.'],
+          ['C','F#m7b5 B7 Em7,Eb7 Dm7,Db7 Cmaj7 B7 Em7 Em7','27~29마디에선 근음이 E · E♭ · D · D♭ · C로 내려가요. 5번 줄 7프렛에서 한 칸씩 내려오세요.']
+        ]
+      },
+      {
+        id:'bossa', title:'Blue Bossa', key:'Cm', style:'보사노바', tempo:76,
+        credit:'Kenny Dorham', link:'https://www.jazzguitar.be/blog/blue-bossa/',
+        sections:[
+          ['A','Cm7 Cm7 Fm7 Fm7 Dm7b5 G7 Cm7 Cm7','처음 네 마디는 코드가 두 마디씩 이어져요. 첫 마디에 짧게 묻고, 다음 마디에 리듬을 바꿔 답해 보세요.'],
+          ['B','Ebm7 Ab7 Dbmaj7 Dbmaj7','9마디부터 D♭장조가 들려요. E♭ · A♭ · D♭을 먼저 친 뒤 같은 리듬으로 3도를 짚어 보세요.'],
+          ['A′','Dm7b5 G7 Cm7 Dm7b5,G7','G7에서 B를 짚고 Cm7에서 반음 위 C에 도착하세요. 마지막 두 코드는 두 박씩 치고 첫 마디로 돌아가요.']
+        ]
+      },
+      {
+        id:'all', title:'All of Me', key:'C', style:'스윙', tempo:70,
+        credit:'Gerald Marks · Seymour Simons', link:'https://www.jazzguitar.be/blog/all-of-me/',
+        sections:[
+          ['A1','C6 C6 E7 E7 A7 A7 Dm7 Dm7','첫 두 마디는 E를 길게 끌어 보세요. E7으로 바뀌면 같은 음이 3도에서 근음으로 들려요.'],
+          ['B','E7 E7 Am7 Am7 D7 D7 Dm7 G7','14~15마디에서 D7의 F♯을 Dm7의 F로 내리세요. 근음이 그대로여도 코드 색깔이 바뀌어요.'],
+          ['A2','C6 C6 E7 E7 A7 A7 Dm7 Dm7','같은 A 구간이에요. 처음에 쳤던 리듬을 그대로 쓰고 끝 음만 다음 코드의 3도로 바꿔 보세요.'],
+          ['C','Fmaj7 Fm7 Em7 A7 Dm7 G7 C6 C6','모달 인터체인지예요. 25~27마디의 3도 A → A♭ → G를 4번 줄 7 → 6 → 5프렛에서 쳐 보세요. Fm7은 C단조에서 빌려 온 코드예요.']
+        ]
+      },
+      {
+        id:'satin', title:'Satin Doll', key:'C', style:'스윙', tempo:60,
+        credit:'Duke Ellington · Billy Strayhorn', link:'https://virt.band/jazz-standards/satin-doll/',
+        sections:[
+          ['A1','Dm7,G7 Dm7,G7 Em7,A7 Em7,A7 Am7,D7 Abm7,Db7 Cmaj7 Em7,A7','한 마디에 코드가 두 개예요. 1박에 D, 3박에 G를 치고 3마디에서는 모양을 두 프렛 올려 보세요.'],
+          ['A2','Dm7,G7 Dm7,G7 Em7,A7 Em7,A7 Am7,D7 Abm7,Db7 Cmaj7 C7','13~14마디에서는 Am7과 D7의 근음을 각각 한 프렛 내리면 A♭m7과 D♭7이 돼요.'],
+          ['B','Gm7,C7 Gm7,C7 Fmaj7 Fmaj7 Am7,D7 Am7,D7 Dm7,G7 Em7,A7','19마디의 Fmaj7에 도착하면 두 박 쉬어 보세요. 21마디에서는 앞의 리듬을 한 음 높여 다시 시작해요.'],
+          ['A3','Dm7,G7 Dm7,G7 Em7,A7 Em7,A7 Am7,D7 Abm7,Db7 C6 C6','31마디 C6에서 E로 끝내고 마지막 마디에는 반주를 들어 보세요. 첫 음을 속으로 불러 보면서 다음 바퀴를 준비해요.']
+        ]
+      },
+      {
+        id:'blues', title:'F Jazz Blues', key:'F', style:'스윙', tempo:72, credit:'12마디 연습곡',
+        sections:[
+          ['A','F7 Bb7 F7 Cm7,F7','F7에서 짧은 리듬을 하나 만들어요. B♭7에서도 그 리듬을 쓰고 3마디에서 처음 멜로디로 돌아오세요.'],
+          ['A′','Bb7 Bb7 F7 D7','5마디의 B♭7에서 D를 길게 끌어 보세요. 7마디의 F7에서는 A를 치고 한 박 쉬세요.'],
+          ['B','Gm7 C7 F7,D7 Gm7,C7','Gm7 · C7 · F7의 3도 B♭ · E · A를 짚어 보세요. 마지막 두 마디는 두 박마다 코드가 바뀌어요.']
+        ]
+      }
+    ].map(song => {
+      const bars = song.sections.flatMap(([section, line, tip]) =>
+        line.split(' ').map((bar,i)=>({ section, tip, first:i===0, chords:bar.split(',') })));
+      return {...song,bars};
+    });
+    const songById = id => songBook.find(s=>s.id===id) || songBook[0];
+    const songLengths = s => [4,8,16,s.bars.length].filter((n,i,a)=>n<=s.bars.length && a.indexOf(n)===i);
+    const songEl = id => document.getElementById('song-'+id);
+    const songNow = () => songById(state.songs.id);
+    const songSettings = () => state.songs.charts[state.songs.id];
+    function defaultSongs() {
+      return {id:songBook[0].id, guide:'root', repeat:true, charts:Object.fromEntries(songBook.map(s=>
+        [s.id,{bpm:s.tempo,start:0,len:4,rounds:0}]))};
+    }
+    const songCursor = {bar:0,beat:-1,count:0,ended:false,fromTop:false};
+    function cueSong(bar=songSettings().start) {
+      Object.assign(songCursor,{bar,beat:-1,count:0,ended:false,fromTop:false});
+    }
+
+    // Place roots on strings 5 and 6. Thirds share the same small area on strings 2–4.
+    function chartChord(name) {
+      const [,letter,acc,quality] = name.match(/^([A-G])([#b]?)(maj7|m7b5|m7|7|6)$/);
+      const root = mod12({C:0,D:2,E:4,F:5,G:7,A:9,B:11}[letter]+({b:-1,'':0,'#':1}[acc]));
+      const third = quality==='m7' || quality==='m7b5' ? 3 : 4;
+      const fifth = quality==='m7b5' ? 6 : 7;
+      const upper = quality==='maj7' ? 11 : quality==='6' ? 9 : 10;
+      const symbol = letter+({'#':'♯',b:'♭','':''}[acc]);
+      const suffix = quality==='m7b5'?'ø7':quality;
+      const bass = 32 + mod12(root-32);
+      const thirdPC = mod12(root+third);
+      const spelling = ({A7:'C♯',B7:'D♯',D7:'F♯',E7:'G♯',Abm7:'C♭'})[name] || NOTE_NAMES[thirdPC].replace('b','♭');
+      const location = (label,midi,string) => ({label,string,fret:midi-STRINGS[string-1].openMidi,midi});
+      const low = 42+mod12(root-42), high = 52+mod12(thirdPC-52);
+      return {
+        label:symbol+suffix, symbol, suffix, bass, bass5:32+mod12(bass+fifth-32),
+        voicing:[0,third,fifth,upper].map(n=>48+mod12(root+n)).sort((a,b)=>a-b),
+        root:location(symbol,low,low<47?6:5),
+        third:location(spelling,high,high<58?4:high<63?3:2)
+      };
+    }
+    const songChords = Object.fromEntries([...new Set(songBook.flatMap(s=>s.bars.flatMap(b=>b.chords)))].map(name=>[name,chartChord(name)]));
+    function chartSymbol(c) {
+      const root=c.symbol[0], acc=c.symbol.slice(1);
+      return `${root}${acc?`<span class="song-acc">${acc}</span>`:''}<small>${c.suffix}</small>`;
+    }
+    function songSheet(s) {
+      const guide = state.songs.guide;
+      let rows='';
+      for (let i=0; i<s.bars.length; i+=4) {
+        const first=s.bars[i];
+        rows+=`<div class="sheet-row">
+          <div class="sheet-section">${first.first?`<b>${first.section}</b>`:''}</div>
+          ${s.bars.slice(i,i+4).map((bar,j)=>{
+            const chords=bar.chords.map(n=>songChords[n]);
+            return `<button type="button" class="sheet-bar${chords.length>1?' split':''}" data-measure="${i+j}" aria-label="${i+j+1}마디 ${chords.map(c=>c.label).join(', 3박 ')}">
+              <span class="sheet-number">${i+j+1}</span>
+              <span class="sheet-notes">${chords.map(c=>`<span class="sheet-change"><strong>${chartSymbol(c)}</strong>${guide==='none'?'':`<span class="sheet-guide">${c[guide].label}</span>`}</span>`).join('')}</span>
+              <span class="sheet-slashes" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </button>`;
+          }).join('')}
+        </div>`;
+      }
+      return rows;
+    }
+    function renderSongs() {
+      const s=songNow(), opt=songSettings(), n=s.bars.length;
+      if(songCursor.bar<opt.start || songCursor.bar>=opt.start+opt.len) cueSong();
+      const view=document.getElementById('view-songs');
+      view.innerHTML=`<section class="studio-card song-card" aria-label="곡 연습">
+        <div class="song-heading">
+          <div>
+            <label class="song-picker"><select id="song-select" aria-label="연습곡 선택">
+              ${songBook.map(t=>`<option value="${t.id}" ${s===t?'selected':''}>${t.title}</option>`).join('')}
+            </select><i data-lucide="chevron-down"></i></label>
+            <div class="song-meta">${s.key} · ${s.style} · 4/4 · ${n}마디 <span>${s.sections.map(a=>a[0]).join(' ‒ ')}</span></div>
+          </div>
+          <div class="song-credit"><span>${s.credit}</span><button id="song-print" aria-label="전체 코드 악보 인쇄" title="전체 코드 악보 인쇄"><i data-lucide="printer"></i><span>악보 인쇄</span></button></div>
+          <h1 class="song-print-title">${s.title} <small>${s.credit}</small></h1>
+        </div>
+        <div class="song-options">
+          <div class="song-lengths" role="group" aria-label="연습 길이">
+            ${songLengths(s).map(len=>`<button data-length="${len}" aria-pressed="${opt.len===len}">${len===n?'전체':len+'마디'}</button>`).join('')}
+          </div>
+          <div class="song-range">
+            <button id="song-prev" aria-label="이전 구간"><i data-lucide="chevron-left"></i></button>
+            <b id="song-range"></b>
+            <button id="song-next" aria-label="다음 구간"><i data-lucide="chevron-right"></i></button>
+          </div>
+          <label class="song-guide">표시
+            <select id="song-guide" aria-label="목표음 표시">
+              <option value="root">근음 · 5·6번 줄</option>
+              <option value="third">3도 · 코드의 색깔</option>
+              <option value="none">코드만 보기</option>
+            </select>
+          </label>
+        </div>
+        <div id="song-deck" class="song-deck">
+          <div class="song-transport">
+            <button id="song-home" title="구간 처음으로" aria-label="구간 처음으로"><i data-lucide="skip-back"></i></button>
+            <button id="song-play"><i data-lucide="play" class="play-icon"></i><i data-lucide="pause" class="pause-icon"></i><span></span></button>
+          </div>
+          <div class="song-position"><b id="song-step"></b><div id="song-pulse"><i></i><i></i><i></i><i></i></div></div>
+          <div class="song-current">
+            <strong id="song-current"></strong><span id="song-target"></span>
+          </div>
+          <div class="song-up"><span>다음</span><b id="song-up"></b></div>
+          <div class="song-tempo">
+            <button id="song-slower" aria-label="템포 5 낮추기"><i data-lucide="minus"></i></button>
+            <label><input id="song-bpm" aria-label="곡 연습 BPM" type="number" min="40" max="200" inputmode="numeric" value="${opt.bpm}">BPM</label>
+            <button id="song-faster" aria-label="템포 5 높이기"><i data-lucide="plus"></i></button>
+          </div>
+          <button id="song-repeat" aria-pressed="${state.songs.repeat}" aria-label="구간 반복"><i data-lucide="repeat-2"></i><span>반복</span></button>
+        </div>
+        <div class="song-hint"><b id="song-section"></b><span id="song-tip"></span></div>
+        <div class="song-caption"><span>마디를 누르면 그곳부터 시작해요.</span><span>코드가 둘이면 1·3박에 바꿔요.</span></div>
+        <div id="song-score" aria-label="${s.title} 전체 코드 악보">${songSheet(s)}</div>
+        <div class="song-foot">
+          <span id="song-rounds"></span>
+          <span>${s.bars.some(b=>b.chords.some(n=>n.endsWith('m7b5')))?'ø7 = m7♭5　':''}빗금 하나가 한 박이에요.</span>
+        </div>
+        <div class="song-about">연습용 코드 편곡이라 녹음에 따라 조성이나 끝부분이 다를 수 있어요.
+          ${s.link?`<a href="${s.link}" target="_blank" rel="noopener noreferrer">곡 해설 ↗</a>`:''}
+        </div>
+      </section>`;
+      songEl('guide').value=state.songs.guide;
+      songEl('select').onchange=e=>{
+        stopLoop(); state.songs.id=e.target.value; cueSong(); saveState(); renderSongs();
+      };
+      songEl('guide').onchange=e=>{
+        state.songs.guide=e.target.value; saveState();
+        songEl('score').innerHTML=songSheet(s); drawSong();
+      };
+      songEl('score').onclick=e=>{
+        const cell=e.target.closest('[data-measure]');
+        if(!cell) return;
+        const bar=Number(cell.dataset.measure);
+        if(opt.len!==n) opt.start=Math.min(bar,n-opt.len);
+        seekSong(bar);
+      };
+      for(const btn of view.querySelectorAll('[data-length]')) btn.onclick=()=>{
+        const len=Number(btn.dataset.length);
+        opt.start=Math.min(Math.floor(songCursor.bar/len)*len,n-len);
+        opt.len=len; seekSong(opt.start);
+      };
+      function shiftRange(direction) {
+        opt.start=Math.max(0,Math.min(n-opt.len,opt.start+direction*opt.len));
+        seekSong(opt.start);
+      }
+      songEl('prev').onclick=()=>shiftRange(-1);
+      songEl('next').onclick=()=>shiftRange(1);
+      songEl('home').onclick=()=>seekSong(opt.start);
+      songEl('play').onclick=()=>toggleSong();
+      songEl('repeat').onclick=()=>{
+        state.songs.repeat=!state.songs.repeat;
+        saveState(); drawSong();
+      };
+      const setTempo=bpm=>{
+        opt.bpm=Math.max(40,Math.min(200,Math.round(Number(bpm)||opt.bpm)));
+        songEl('bpm').value=opt.bpm;
+        saveState();
+      };
+      songEl('bpm').onchange=e=>setTempo(e.target.value);
+      songEl('bpm').onkeydown=e=>{if(e.key==='Enter') e.target.blur()};
+      songEl('slower').onclick=()=>setTempo(opt.bpm-5);
+      songEl('faster').onclick=()=>setTempo(opt.bpm+5);
+      songEl('print').onclick=()=>{stopLoop(); drawSong(); window.print()};
+      drawSong();
+      if(window.lucide) lucide.createIcons();
+    }
+    function seekSong(bar) {
+      const playing=loop.playing;
+      stopLoop(); cueSong(bar); saveState();
+      if(playing) toggleSong(false);
+      else drawSong();
+    }
+    function keepBarVisible(cell) {
+      const rect=cell.getBoundingClientRect(), deck=songEl('deck');
+      const limit=Math.max(deck.getBoundingClientRect().bottom,
+        document.querySelector('header').getBoundingClientRect().bottom+deck.offsetHeight);
+      if(rect.top<limit+5 || rect.bottom>innerHeight-8) {
+        const pad=Math.max(6,Math.min(90,(innerHeight-limit-rect.height)/3));
+        window.scrollBy(0,rect.top-limit-pad);
+      }
+    }
+
+    function drawSong(follow=false) {
+      const s=songNow(), opt=songSettings(), {bar,beat,count,ended}=songCursor;
+      const measure=s.bars[bar], end=opt.start+opt.len, chordIdx=beat>=2 && measure.chords.length>1?1:0;
+      const chord=songChords[measure.chords[chordIdx]];
+      const nextBar=bar+1<end?bar+1:state.songs.repeat?opt.start:null;
+      const next=measure.chords[chordIdx+1] || s.bars[nextBar]?.chords[0];
+      const guide=chord[state.songs.guide];
+      const btn=songEl('play');
+      btn.classList.toggle('playing',loop.playing);
+      btn.querySelector('span').textContent=loop.playing?'멈춤':'재생';
+      btn.setAttribute('aria-label',loop.playing?'반주 멈춤':'반주 재생');
+      songEl('repeat').setAttribute('aria-pressed',state.songs.repeat);
+      songEl('repeat').querySelector('span').textContent=state.songs.repeat?'반복':'한 번';
+      songEl('range').textContent=`${opt.start+1}–${end}마디`;
+      songEl('prev').disabled=!opt.start;
+      songEl('next').disabled=end===s.bars.length;
+      document.querySelectorAll('#view-songs [data-length]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.length)===opt.len));
+      songEl('section').textContent=measure.section;
+      songEl('tip').textContent=measure.tip;
+      songEl('rounds').textContent=`전체 재생 ${opt.rounds}회`;
+      songEl('step').textContent=ended?'재생 끝':count?`준비 ${count}`:`${bar+1} / ${s.bars.length}`;
+      songEl('current').innerHTML=chartSymbol(chord);
+      songEl('up').textContent=ended?'끝':next?songChords[next].label:'끝';
+      songEl('target').textContent=guide?`${guide.label} · ${guide.string}번 줄 ${guide.fret}프렛`:`${measure.section} · ${bar+1}마디`;
+      const cells=songEl('score').querySelectorAll('[data-measure]');
+      cells.forEach((cell,i)=>{
+        cell.classList.toggle('in-range',i>=opt.start && i<end);
+        cell.classList.toggle('range-start',i===opt.start);
+        cell.classList.toggle('range-end',i===end-1);
+        if(i===bar) cell.setAttribute('aria-current','step');
+        else cell.removeAttribute('aria-current');
+      });
+      cells[bar].querySelectorAll('.sheet-change').forEach((ch,i)=>ch.classList.toggle('current',i===chordIdx));
+      cells[bar].querySelectorAll('.sheet-slashes i').forEach((slash,i)=>slash.classList.toggle('active',i===beat));
+      songEl('pulse').querySelectorAll('i').forEach((dot,i)=>dot.classList.toggle('active',count?i===4-count:i===beat));
+      if(follow) keepBarVisible(cells[bar]);
+    }
+    function toggleSong(countIn=true) {
+      if(loop.playing) {
+        stopLoop(); drawSong(); return;
+      }
+      const ctx=ensureAudioEngine();
+      if(!ctx) {showToast('이 브라우저에서 소리를 재생할 수 없습니다.');return}
+      stopQuizAudio();
+      if(songCursor.ended) cueSong();
+      songCursor.fromTop=songCursor.bar===0;
+      songCursor.beat=-1;
+      songCursor.count=countIn?4:0;
+      loop.playing=true; loop.countInLeft=songCursor.count;
+      loop.nextBeat=songCursor.bar*4;
+      loop.nextNoteTime=ctx.currentTime+.06;
+      updateTimerUI(); drawSong(true);
+      runLookaheadScheduler();
+      loop.timerId=setInterval(runLookaheadScheduler,25);
+    }
+    function scheduleSongBeat(when,sec) {
+      const s=songNow(), opt=songSettings(), swing=s.style==='스윙';
+      const delay=Math.max(0,when-audioCtx.currentTime);
+      if(loop.countInLeft) {
+        const left=loop.countInLeft--;
+        playClick(4-left,true,swing,sec,delay,true);
+        onBeat(when,()=>{songCursor.count=left; drawSong()});
+        return;
+      }
+      if(loop.nextBeat===(opt.start+opt.len)*4) {
+        const full=songCursor.fromTop && opt.len===s.bars.length;
+        const repeat=state.songs.repeat;
+        onBeat(when,()=>{
+          if(full) {opt.rounds++;saveState()}
+          songCursor.fromTop=opt.start===0;
+          if(!repeat) {
+            songCursor.ended=true; stopLoop(); drawSong();
+          }
+        });
+        if(!repeat) {loop.nextNoteTime=Infinity;return}
+        loop.nextBeat=opt.start*4;
+      }
+      const bar=Math.floor(loop.nextBeat/4), beat=loop.nextBeat%4;
+      const chords=s.bars[bar].chords, change=beat===2 && chords.length===2;
+      const c=songChords[chords[beat>=2 && chords.length===2 ? 1 : 0]];
+      playClick(beat,false,swing,sec,delay,true);
+      if(beat%2===0) {
+        playBass(beat===0 || change?c.bass:c.bass5,1.65*sec,delay,true);
+        const offbeat=beat===2 && !change;
+        playChord(c.voicing,sec*(offbeat ? .70 : 1.25),delay+(offbeat?(swing ? .66 : .5)*sec:0),.19,true);
+      } else if(!swing && beat===1) {
+        playChord(c.voicing,.32*sec,delay+.5*sec,.13,true);
+      }
+      onBeat(when,()=>{
+        Object.assign(songCursor,{bar,beat,count:0});
+        drawSong(beat===0);
+      });
+      loop.nextBeat++;
+    }
+    function openSongLink() {
+      const [,id,measure,guide]=location.hash.split('/');
+      if(location.hash.split('/')[0]!=='#songs') return;
+      lessonReset(); stopBlitz();
+      state.tab='songs';
+      if(songBook.some(s=>s.id===id)) {
+        state.songs.id=id;
+        const bar=Number(measure)-1;
+        if(Number.isInteger(bar) && bar>=0 && bar<=songNow().bars.length-4) {
+          Object.assign(songSettings(),{start:bar,len:4});
+        }
+        if(['root','third','none'].includes(guide)) state.songs.guide=guide;
+        history.replaceState(null,'','#songs');
+      }
+      cueSong(); saveState();
+    }
+
     const STORAGE_KEY = 'jens_jazz_studio_v8';
     const todayKey = () => {
       const d = new Date();
@@ -1384,6 +1938,7 @@
       return {
         schema: 11,
         tab: 'daily',
+        songs: defaultSongs(),
         daily: {id: LESSONS[0].id, guide: 'answer', tempo: {}, best: {}},
         posIdx: 2,
         progId: 'ii_v_i',
@@ -1418,7 +1973,20 @@
         'shellStrings' in raw.prefs || 'shellDrill' in raw.prefs || 'domScale' in raw.prefs ||
         'blindStudio' in raw.prefs || 'bestBlitzScore' in raw.quizStats);
       const stageOrder = i => legacy ? [0,2,1,3,4][i] : i;
-      out.tab = pickEnum(raw.tab, ['daily','studio','quiz'], def.tab);
+      out.tab = pickEnum(raw.tab, ['daily','songs','studio','quiz'], def.tab);
+      const songs = raw.songs || {};
+      out.songs.id=songById(songs.id).id;
+      out.songs.guide=pickEnum(songs.guide,['root','third','none'],'root');
+      out.songs.repeat=songs.repeat!==false;
+      for(const s of songBook) {
+        const entry=songs.charts?.[s.id];
+        if(!entry) continue;
+        const opt=out.songs.charts[s.id];
+        opt.len=songLengths(s).includes(entry.len)?entry.len:4;
+        opt.start=clampInt(entry.start,0,s.bars.length-opt.len,0);
+        opt.bpm=clampInt(entry.bpm,40,200,opt.bpm);
+        opt.rounds=clampInt(entry.rounds,0,1000000,0);
+      }
       const d = raw.daily || {};
       out.daily.id = lessonById(d.id).id;
       out.daily.guide = pickEnum(d.guide,['answer','on','off'],def.daily.guide);
@@ -1618,6 +2186,7 @@
     function stopLoop() {
       if (loop.playing) {
         loop.playing = false;
+        if(state.tab==='songs' && !songCursor.ended) cueSong(songCursor.bar);
         if (loop.timerId) clearInterval(loop.timerId);
         loop.timerId = null;
         loop.uiTimers.forEach(t => clearTimeout(t));
@@ -2090,8 +2659,10 @@
       if (loop.nextNoteTime < ctx.currentTime - .25) loop.nextNoteTime = ctx.currentTime + .05;
       while (loop.nextNoteTime < ctx.currentTime + scheduleAheadSec) {
         const daily = state.tab === 'daily';
-        const seconds = 60 / (daily ? lessonTempo() : state.prefs.bpm);
+        const songs = state.tab === 'songs';
+        const seconds = 60 / (daily ? lessonTempo() : songs ? songSettings().bpm : state.prefs.bpm);
         if (daily) scheduleLessonBeat(loop.nextNoteTime);
+        else if(songs) scheduleSongBeat(loop.nextNoteTime, seconds);
         else scheduleBeat(loop.nextNoteTime);
         loop.nextNoteTime += seconds;
       }
@@ -2663,13 +3234,15 @@
     }
 
     function renderAll() {
-      for (const id of ['daily','studio','quiz']) {
+      for (const id of ['daily','songs','studio','quiz']) {
         document.getElementById('view-'+id).classList.toggle('hidden',state.tab!==id);
         document.getElementById('tab-'+id).setAttribute('aria-pressed',String(state.tab===id));
       }
       document.getElementById('btn-focus-mode').classList.toggle('hidden', state.tab==='quiz');
       updateTimerUI();
+      if(state.tab!=='songs' && location.hash==='#songs') history.replaceState(null,'',location.href.split('#')[0]);
       if (state.tab==='daily') renderDaily();
+      else if (state.tab==='songs') renderSongs();
       else if (state.tab==='studio') renderStudio();
       else renderQuiz();
       if (window.lucide) lucide.createIcons();
@@ -2681,13 +3254,22 @@
       Object.assign(qz,freshQuiz());
       Object.assign(loop,{abRange:[0,3],totalBeat:0,nextBeat:0,stepIdx:0,loopCount:1,countInLeft:0});
       studioReveal=false; lessonReset();
-      state=candidate;
+      state=candidate; cueSong();
       document.body.classList.remove('focus-mode');
       closeAllModals(); renderAll(); window.scrollTo(0,0);
       return true;
     }
     window.addEventListener('DOMContentLoaded', () => {
-      for (const tab of ['daily','studio','quiz']) {
+      const head=document.querySelector('header');
+      new ResizeObserver(()=>document.documentElement.style.setProperty('--head-height',head.offsetHeight+'px')).observe(head);
+      cueSong();
+      openSongLink();
+      window.addEventListener('hashchange',()=>{
+        if(location.hash.split('/')[0]==='#songs') {
+          openSongLink(); renderAll(); window.scrollTo(0,0);
+        }
+      });
+      for (const tab of ['daily','songs','studio','quiz']) {
         document.getElementById('tab-'+tab).addEventListener('click', () => {
           lessonReset(); stopQuizAudio(); stopBlitz();
           document.body.classList.remove('focus-mode');
@@ -2782,6 +3364,10 @@
         if (state.tab!=='quiz' && (e.key === 'f' || e.key === 'F')) { document.body.classList.toggle('focus-mode'); return; }
         if (state.tab==='daily') {
           if (e.code==='Space' && document.activeElement.tagName!=='BUTTON') { e.preventDefault(); playLesson(); }
+          return;
+        }
+        if (state.tab==='songs') {
+          if(e.code==='Space' && document.activeElement.tagName!=='BUTTON') {e.preventDefault(); toggleSong()}
           return;
         }
         if (state.tab !== 'studio') return;
